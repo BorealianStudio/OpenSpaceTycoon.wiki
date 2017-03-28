@@ -6,8 +6,7 @@ Si vous êtes sur cette page, c'est probablement que vous envisagez participer a
 Comme le projet est sur github, il est nécessaire d'installer git sur le pc que vous utiliserez pour travailler. 
  https://git-scm.com/downloads
 
-Pour simplifier l'utilisation, l'utilisation de tortoiseGit est intéressante : 
- https://tortoisegit.org/download/
+Un outil visuel pour faire du GIT :  https://tortoisegit.org/download/
 
 ## Le protocole général
 
