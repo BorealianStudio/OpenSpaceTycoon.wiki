@@ -27,6 +27,12 @@ Ensuite vous pouvez fait un "push" pour que votre fork sur github soit bien à j
 
 Maintenant que vous avez un dépôt local bien à jour, vous pouvez attaquer les résolutions de bug. Afin d'effectuer les développements pour un "Issue", il est recommandé de créer une branche dédié. Il est également préférable de la tenir à jour en faisant un "merge" depuis le master régulièrement pour réduire les risques de conflits au PullRequest.
 
+## Choisir un Issue
+
+Pour décider quoi faire comme contribution, il faut choisir un "Issue" qui est prêt à être programmé. On peut donc aller voir la page du projet : [projet space tycoon](https://github.com/BorealianStudio/OpenSpaceTycoon/projects/1) 
+
+Sur la page, vous pourrez voir les Issues qui sont "A coder". Choisissez en un qui semble vous convenir.
+
 ## Quoi faire?
 
 Une fois que vous avez choisi un Issue, vous trouverez normalement une description de la tâche à accomplir dans la description en plus d'une information indiquant les tests qui sont nécessaire pour cet Issue.
