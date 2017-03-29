@@ -1,17 +1,31 @@
+# Contribution au code
+
 Cette page à pour but de préciser les détails des contributions quand elle touchent au code source.
 
 ## préparation de l'environnement
 
 Afin d'effectuer les développements pour un issue, il est recommandé de créer une branche dédié au ticket. Il est également préférable de la tenir à jour en faisant un "merge" depuis le master.
 
+## Quoi faire?
+
+Une fois que vous avez choisi un Issue, vous trouverez normalement une description de la tâche à accomplir dans la description en plus d'une information indiquant les tests qui sont nécessaire pour cet Issue.
+
+Si par exemple, dans la description on parle de test nommées Issue#1, alors il faut chercher dans les sources et partout où vous trouvez [ignore("Issue#1")], vous devez supprimer cette ligne. Cela aura pour conséquence d'activer le test sur la ligne suivante. Votre mission sera donc de vous assurer que ce test est maintenant fonctionnel.
+
 ## Lancer les tests en local
 
-Dans visual studio community 2015, aller dans l'onglet Test/Executer/
+Dans visual studio community 2015 : 
+ * Pour lancer les tests : aller dans le menu Test/Run/All Tests. 
+ * Pour voir les resultats : Test/Windows/Test explorer. Vous y trouverez les test exécutés, ignorés, réussis et échoués. Normalement seul vos test devraient échouer à ce moment, et aucun test ne devrait échouer au moment de faire le pull request.
 
 ## Intégration continue
 
-Il est possible d'intégrer travis à votre fork ce qui vous permet de profiter de l'intégration continue. L'intégration continue lance, à chaque push, une compilation du projet, une vérification du style du code et les tests automatiques. Les tests doivent être réussi pour qu'un dévelopement puisse être intégré au repo principale.
+Il est possible d'intégrer Travis à votre fork ce qui vous permet de profiter de l'intégration continue sur votre dépôt. L'intégration continue lance, à chaque push, une compilation du projet, une vérification du style du code et les tests automatiques. 
+Il faut savoir que lors que vous ferez un pull Request, cette intégration sera également joué sur votre pull Request, et aucune chance de voir son pull request accepté si l'intégration n'est pas verte!
+
 
 ## Style du code
+
+Le style du code est vérifié par les administrateur lors qu'un pull request est fait (nous n'avons pas trouvé d'outil permettant de le faire sous linux et donc dans Travis-ci) Si votre code ne respecte pas le style, vous serez informé et vous n'aurez qu'à corriger pour continuer.
 
 [règles de style du code](StyleCode)
